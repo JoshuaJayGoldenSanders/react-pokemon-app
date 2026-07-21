@@ -1,0 +1,48 @@
+.app {
+  min-height: 100vh;
+  text-align: center;
+  padding-top: 50px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #ffcb05;
+}
+
+button:hover {
+  opacity: 0.6;
+}
+
+.pokemon-card {
+  width: 260px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.pokemon-card h2 {
+  text-transform: capitalize;
+}
+
+.pokemon-card img {
+  width: 160px;
+  height: 160px;
+  image-rendering: pixelated;
+}
+
+.error {
+  margin-top: 20px;
+  color: red;
+}
